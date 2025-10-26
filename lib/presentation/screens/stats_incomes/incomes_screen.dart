@@ -23,13 +23,13 @@ class IncomesScreen extends StatelessWidget {
               if (Platform.isIOS)
                 CupertinoSliverNavigationBar(
                   stretch: true,
-                  largeTitle: Text('Ingresos'),
+                  largeTitle: Text('Incomes'),
                   previousPageTitle: AppLocalizations.of(context)!.misc_back,
                 ),
               if (Platform.isAndroid)
                 SliverAppBar(
                   title: Text(
-                    'Ingresos',
+                    'Incomes',
                   ),
                   elevation: 0.5,
                   floating: true,

@@ -15,7 +15,7 @@ class BudgetsSavings extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Ahorros',
+      title: 'Savings',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return Column(
@@ -25,14 +25,14 @@ class BudgetsSavings extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'PRESUPUESTO',
+                    'Budget',
                     style: Theme.of(context)
                         .textTheme
                         .caption!
                         .copyWith(fontWeight: FontWeight.bold),
                   ),
                   Text(
-                    'AHORROS',
+                    'SAVINGS',
                     style: Theme.of(context)
                         .textTheme
                         .caption!
@@ -77,7 +77,7 @@ class BudgetsSavings extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'Total ahorros',
+                    'Total Savings',
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
                     ),
@@ -102,7 +102,7 @@ class BudgetsSavings extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

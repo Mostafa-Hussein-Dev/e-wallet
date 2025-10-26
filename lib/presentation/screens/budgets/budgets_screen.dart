@@ -21,7 +21,7 @@ class BudgetsScreen extends StatelessWidget {
           slivers: [
             CupertinoSliverNavigationBar(
               stretch: true,
-              largeTitle: Text(AppLocalizations.of(context)!.misc_budgets),
+              largeTitle: Text(AppLocalizations.of(context)!.misc_budget),
               previousPageTitle: AppLocalizations.of(context)!.misc_back,
               trailing: GestureDetector(
                 child: const Icon(
@@ -41,7 +41,13 @@ class BudgetsScreen extends StatelessWidget {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(AppLocalizations.of(context)!.misc_budgets),
           actions: [
             IconButton(
@@ -50,6 +56,8 @@ class BudgetsScreen extends StatelessWidget {
             )
           ],
         ),
+    ),
+          ),
         body: BudgetsContent(),
       );
     }

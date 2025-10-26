@@ -47,50 +47,32 @@ class Budget extends Entity<BudgetId> {
 
   factory Budget.inv() => Budget(
         id: BudgetId('inv'),
-        name: 'Inversiones',
+        name: 'Investments',
         abbreviation: 'INV',
         color: AppColors.primaryColor.value,
       );
   factory Budget.seg() => Budget(
-        id: BudgetId('seg'),
-        name: 'Seguridad',
-        abbreviation: 'SEG',
+        id: BudgetId('sec'),
+        name: 'Security',
+        abbreviation: 'SEC',
         color: AppColors.primaryColor.value,
       );
   factory Budget.dar() => Budget(
-        id: BudgetId('dar'),
-        name: 'Contribución',
-        abbreviation: 'DAR',
+        id: BudgetId('con'),
+        name: 'Contribution',
+        abbreviation: 'CON',
         color: AppColors.primaryColor.value,
       );
   factory Budget.gap() => Budget(
-        id: BudgetId('gap'),
-        name: 'Gastos Anuales Programados',
-        abbreviation: 'GAP',
+        id: BudgetId('anu'),
+        name: 'Planned Annual Expenses',
+        abbreviation: 'ANU',
         color: AppColors.primaryColor.value,
       );
   factory Budget.sos() => Budget(
         id: BudgetId('sos'),
-        name: 'Imprevistos',
+        name: 'Unexpected Events',
         abbreviation: 'SOS',
-        color: AppColors.primaryColor.value,
-      );
-  factory Budget.div() => Budget(
-        id: BudgetId('div'),
-        name: 'Diversión',
-        abbreviation: 'DIV',
-        color: AppColors.primaryColor.value,
-      );
-  factory Budget.rel() => Budget(
-        id: BudgetId('rel'),
-        name: 'Relaciones',
-        abbreviation: 'REL',
-        color: AppColors.primaryColor.value,
-      );
-  factory Budget.sue() => Budget(
-        id: BudgetId('sue'),
-        name: 'Sueños',
-        abbreviation: 'SUE',
         color: AppColors.primaryColor.value,
       );
 
@@ -101,9 +83,6 @@ class Budget extends Entity<BudgetId> {
       Budget.dar(),
       Budget.gap(),
       Budget.sos(),
-      Budget.div(),
-      Budget.rel(),
-      Budget.sue(),
     ];
   }
 }

@@ -14,7 +14,7 @@ class BudgetsInfoWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: AppLocalizations.of(context)!.misc_budgets,
+      title: AppLocalizations.of(context)!.misc_budget,
       actionTitle: AppLocalizations.of(context)!.global_view_more,
       onActionPressed: () => AppNavigator.navigateToBudgetsStatsPage(context),
       content: Column(

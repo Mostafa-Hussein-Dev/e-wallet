@@ -15,7 +15,7 @@ class CashFlowGraph extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Gráfica',
+      title: 'Graphics',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return CashFlowMeter(
@@ -31,7 +31,7 @@ class CashFlowGraph extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

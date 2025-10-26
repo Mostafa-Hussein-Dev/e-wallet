@@ -15,7 +15,7 @@ class CashFlowDetails extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Detalle',
+      title: 'Details',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return Column(
@@ -34,7 +34,7 @@ class CashFlowDetails extends StatelessWidget {
                   child:
                       Icon(Icons.arrow_forward_rounded, color: AppColors.white),
                 ),
-                title: Text('Ingresos totales'),
+                title: Text('Total Incomes'),
                 trailing: Text(state.incomes.toCurrencyFormat()),
               ),
               ListTile(
@@ -49,7 +49,7 @@ class CashFlowDetails extends StatelessWidget {
                   ),
                   child: Icon(Icons.arrow_back_rounded, color: AppColors.white),
                 ),
-                title: Text('Egresos totales'),
+                title: Text('Total Expenses'),
                 trailing: Text(state.expenses.toCurrencyFormat()),
               ),
               const Divider(),
@@ -57,7 +57,7 @@ class CashFlowDetails extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'Flujo de efectivo',
+                    'Cash Flow',
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
                     ),
@@ -82,7 +82,7 @@ class CashFlowDetails extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

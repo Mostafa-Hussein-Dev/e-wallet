@@ -35,327 +35,330 @@ class SubCategory extends CategoryModel {
     );
   }
 
-  // ??????  HOUSING
+  // HOUSING
+
+  // HOUSING
 
   factory SubCategory.housing() => SubCategory(
-        id: CategoryId('housing'),
-        name: 'Vivienda (general)',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('housing'),
+    name: 'Housing (general)',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
   factory SubCategory.rent() => SubCategory(
-        id: CategoryId('rent'),
-        name: 'Arriendo',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('rent'),
+    name: 'Rent',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
-  factory SubCategory.morgage() => SubCategory(
-        id: CategoryId('morgage'),
-        name: 'Hipoteca',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+  factory SubCategory.mortgage() => SubCategory(
+    id: CategoryId('mortgage'),
+    name: 'Mortgage',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
   factory SubCategory.housingServices() => SubCategory(
-        id: CategoryId('housingServices'),
-        name: 'Servicios Públicos',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('housingServices'),
+    name: 'Utilities',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
   factory SubCategory.admin() => SubCategory(
-        id: CategoryId('admin'),
-        name: 'Administración',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('admin'),
+    name: 'Administration',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
   factory SubCategory.houseMaintenance() => SubCategory(
-        id: CategoryId('houseMaintenance'),
-        name: 'Mantenimiento',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('houseMaintenance'),
+    name: 'Maintenance',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
   factory SubCategory.propertyTaxes() => SubCategory(
-        id: CategoryId('propertyTaxes'),
-        name: 'Impuesto predial',
-        icon: 0xe318,
-        color: CategoryColors.amber,
-        categoryId: CategoryId('housing'),
-      );
+    id: CategoryId('propertyTaxes'),
+    name: 'Property tax',
+    icon: 0xe318,
+    color: CategoryColors.amber,
+    categoryId: CategoryId('housing'),
+  );
 
-  // ??????  FOOD
+// FOOD
 
   factory SubCategory.food() => SubCategory(
-        id: CategoryId('food'),
-        name: 'Alimentación (general)',
-        icon: 0xe532,
-        color: CategoryColors.red,
-        categoryId: CategoryId('food'),
-      );
+    id: CategoryId('food'),
+    name: 'Food (general)',
+    icon: 0xe532,
+    color: CategoryColors.red,
+    categoryId: CategoryId('food'),
+  );
 
   factory SubCategory.generalFood() => SubCategory(
-        id: CategoryId('generalFood'),
-        name: 'Mercado general',
-        icon: 0xe532,
-        color: CategoryColors.red,
-        categoryId: CategoryId('food'),
-      );
+    id: CategoryId('generalFood'),
+    name: 'General groceries',
+    icon: 0xe532,
+    color: CategoryColors.red,
+    categoryId: CategoryId('food'),
+  );
 
   factory SubCategory.meats() => SubCategory(
-        id: CategoryId('meats'),
-        name: 'Carnes',
-        icon: 0xe532,
-        color: CategoryColors.red,
-        categoryId: CategoryId('food'),
-      );
+    id: CategoryId('meats'),
+    name: 'Meats',
+    icon: 0xe532,
+    color: CategoryColors.red,
+    categoryId: CategoryId('food'),
+  );
 
   factory SubCategory.fruitsAndVegetables() => SubCategory(
-        id: CategoryId('fruitsAndVegetables'),
-        name: 'Frutas y verduras',
-        icon: 0xe532,
-        color: CategoryColors.red,
-        categoryId: CategoryId('food'),
-      );
+    id: CategoryId('fruitsAndVegetables'),
+    name: 'Fruits and vegetables',
+    icon: 0xe532,
+    color: CategoryColors.red,
+    categoryId: CategoryId('food'),
+  );
 
   factory SubCategory.miscellaneous() => SubCategory(
-        id: CategoryId('miscellaneous'),
-        name: 'Otros',
-        icon: 0xe532,
-        color: CategoryColors.red,
-        categoryId: CategoryId('food'),
-      );
+    id: CategoryId('miscellaneous'),
+    name: 'Others',
+    icon: 0xe532,
+    color: CategoryColors.red,
+    categoryId: CategoryId('food'),
+  );
 
-  // ??????  TRANSPORTATION
+// TRANSPORTATION
 
   factory SubCategory.transportation() => SubCategory(
-        id: CategoryId('transportation'),
-        name: 'Transporte (general)',
-        icon: 0xf6b0,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('transportation'),
+    name: 'Transportation (general)',
+    icon: 0xf6b0,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.publicTransport() => SubCategory(
-        id: CategoryId('publicTransport'),
-        name: 'Transporte público',
-        icon: 0xf6b0,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('publicTransport'),
+    name: 'Public transportation',
+    icon: 0xf6b0,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.uber() => SubCategory(
-        id: CategoryId('uber'),
-        name: 'Uber / Taxi',
-        icon: 0xf880,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('uber'),
+    name: 'Uber / Taxi',
+    icon: 0xf880,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.tolls() => SubCategory(
-        id: CategoryId('tolls'),
-        name: 'Peajes',
-        icon: 0xf0242,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('tolls'),
+    name: 'Tolls',
+    icon: 0xf0242,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.gas() => SubCategory(
-        id: CategoryId('gas'),
-        name: 'Gasolina',
-        icon: 0xf86d,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('gas'),
+    name: 'Gasoline',
+    icon: 0xf86d,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.parking() => SubCategory(
-        id: CategoryId('parking'),
-        name: 'Parqueadero',
-        icon: 0xf876,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('parking'),
+    name: 'Parking',
+    icon: 0xf876,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.carCredit() => SubCategory(
-        id: CategoryId('carCredit'),
-        name: 'Cuota vehicular',
-        icon: 0xf618,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('carCredit'),
+    name: 'Car installment',
+    icon: 0xf618,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.carAssurance() => SubCategory(
-        id: CategoryId('carAssurance'),
-        name: 'Seguro vehicular',
-        icon: 0xf013e,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('carAssurance'),
+    name: 'Car insurance',
+    icon: 0xf013e,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.carTaxes() => SubCategory(
-        id: CategoryId('carTaxes'),
-        name: 'Impuesto vehicular',
-        icon: 0xf021b,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('carTaxes'),
+    name: 'Car tax',
+    icon: 0xf021b,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.maintenance() => SubCategory(
-        id: CategoryId('maintenance'),
-        name: 'Mantenimiento',
-        icon: 0xf619,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('maintenance'),
+    name: 'Maintenance',
+    icon: 0xf619,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
   factory SubCategory.carWash() => SubCategory(
-        id: CategoryId('carWash'),
-        name: 'Lavada',
-        icon: 0xf867,
-        color: CategoryColors.blue_grey,
-        categoryId: CategoryId('transportation'),
-      );
+    id: CategoryId('carWash'),
+    name: 'Car wash',
+    icon: 0xf867,
+    color: CategoryColors.blue_grey,
+    categoryId: CategoryId('transportation'),
+  );
 
-  // ??????  HEALTH CARE
+// HEALTH CARE
 
   factory SubCategory.healthCare() => SubCategory(
-        id: CategoryId('healthCare'),
-        name: 'Salud (general)',
-        icon: 0xf013e,
-        color: CategoryColors.cyan,
-        categoryId: CategoryId('healthCare'),
-      );
+    id: CategoryId('healthCare'),
+    name: 'Healthcare (general)',
+    icon: 0xf013e,
+    color: CategoryColors.cyan,
+    categoryId: CategoryId('healthCare'),
+  );
 
   factory SubCategory.publicHealth() => SubCategory(
-        id: CategoryId('publicHealth'),
-        name: 'Eps / Seguridad Social',
-        icon: 0xf013e,
-        color: CategoryColors.cyan,
-        categoryId: CategoryId('healthCare'),
-      );
+    id: CategoryId('publicHealth'),
+    name: 'Health Insurance / Social security',
+    icon: 0xf013e,
+    color: CategoryColors.cyan,
+    categoryId: CategoryId('healthCare'),
+  );
 
   factory SubCategory.healthCarePlan() => SubCategory(
-        id: CategoryId('healthCarePlan'),
-        name: 'Medicina prepagada',
-        icon: 0xf7df,
-        color: CategoryColors.cyan,
-        categoryId: CategoryId('healthCare'),
-      );
+    id: CategoryId('healthCarePlan'),
+    name: 'Prepaid Medicine',
+    icon: 0xf7df,
+    color: CategoryColors.cyan,
+    categoryId: CategoryId('healthCare'),
+  );
 
   factory SubCategory.medicalAppointments() => SubCategory(
-        id: CategoryId('medicalAppointments'),
-        name: 'Citas médicas',
-        icon: 0xf7de,
-        color: CategoryColors.cyan,
-        categoryId: CategoryId('healthCare'),
-      );
+    id: CategoryId('medicalAppointments'),
+    name: 'Medical Appointments',
+    icon: 0xf7de,
+    color: CategoryColors.cyan,
+    categoryId: CategoryId('healthCare'),
+  );
 
   factory SubCategory.medicines() => SubCategory(
-        id: CategoryId('medicines'),
-        name: 'Medicamentos',
-        icon: 0xe3d9,
-        color: CategoryColors.cyan,
-        categoryId: CategoryId('healthCare'),
-      );
+    id: CategoryId('medicines'),
+    name: 'Medicines',
+    icon: 0xe3d9,
+    color: CategoryColors.cyan,
+    categoryId: CategoryId('healthCare'),
+  );
 
-  // ??????  SERVICES
+// SERVICES
 
   factory SubCategory.services() => SubCategory(
-        id: CategoryId('services'),
-        name: 'Servicios (general)',
-        icon: 0xf0078,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('services'),
-      );
+    id: CategoryId('services'),
+    name: 'Services (general)',
+    icon: 0xf0078,
+    color: CategoryColors.indigo,
+    categoryId: CategoryId('services'),
+  );
 
   factory SubCategory.cellPhonePlan() => SubCategory(
-        id: CategoryId('cellPhonePlan'),
-        name: 'Plan celular',
-        icon: 0xf0078,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('services'),
-      );
+    id: CategoryId('cellPhonePlan'),
+    name: 'Cell phone plan',
+    icon: 0xf0078,
+    color: CategoryColors.indigo,
+    categoryId: CategoryId('services'),
+  );
 
   factory SubCategory.homePlan() => SubCategory(
-        id: CategoryId('homePlan'),
-        name: 'Plan hogar (Wifi, TV)',
-        icon: 0xe6e7,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('services'),
-      );
+    id: CategoryId('homePlan'),
+    name: 'Home plan (Wifi, TV)',
+    icon: 0xe6e7,
+    color: CategoryColors.indigo,
+    categoryId: CategoryId('services'),
+  );
 
   factory SubCategory.subscriptions() => SubCategory(
-        id: CategoryId('subscriptions'),
-        name: 'Suscripciones',
-        icon: 0xf860,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('services'),
-      );
+    id: CategoryId('subscriptions'),
+    name: 'Subscriptions',
+    icon: 0xf860,
+    color: CategoryColors.indigo,
+    categoryId: CategoryId('services'),
+  );
 
   factory SubCategory.otherServices() => SubCategory(
-        id: CategoryId('otherServices'),
-        name: 'Otros servicios',
-        icon: 0xf7f4,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('services'),
-      );
+    id: CategoryId('otherServices'),
+    name: 'Other services',
+    icon: 0xf7f4,
+    color: CategoryColors.indigo,
+    categoryId: CategoryId('services'),
+  );
 
-  // ??????  RECREATION
+// RECREATION
 
   factory SubCategory.recreation() => SubCategory(
-        id: CategoryId('recreation'),
-        name: 'Diversión (general)',
-        icon: 0xf0112,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('recreation'),
-      );
+    id: CategoryId('recreation'),
+    name: 'Recreation (general)',
+    icon: 0xf0112,
+    color: CategoryColors.purple,
+    categoryId: CategoryId('recreation'),
+  );
 
   factory SubCategory.restaurants() => SubCategory(
-        id: CategoryId('restaurants'),
-        name: 'Restaurantes',
-        icon: 0xf0112,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('recreation'),
-      );
+    id: CategoryId('restaurants'),
+    name: 'Restaurants',
+    icon: 0xf0112,
+    color: CategoryColors.purple,
+    categoryId: CategoryId('recreation'),
+  );
 
   factory SubCategory.cinema() => SubCategory(
-        id: CategoryId('cinema'),
-        name: 'Cine',
-        icon: 0xed7e,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('recreation'),
-      );
+    id: CategoryId('cinema'),
+    name: 'Cinema',
+    icon: 0xed7e,
+    color: CategoryColors.purple,
+    categoryId: CategoryId('recreation'),
+  );
 
   factory SubCategory.events() => SubCategory(
-        id: CategoryId('events'),
-        name: 'Otros eventos',
-        icon: 0xe23e,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('recreation'),
-      );
+    id: CategoryId('events'),
+    name: 'Other events',
+    icon: 0xe23e,
+    color: CategoryColors.purple,
+    categoryId: CategoryId('recreation'),
+  );
 
   factory SubCategory.travels() => SubCategory(
-        id: CategoryId('travels'),
-        name: 'Viajes',
-        icon: 0xf54c,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('recreation'),
-      );
+    id: CategoryId('travels'),
+    name: 'Travels',
+    icon: 0xf54c,
+    color: CategoryColors.purple,
+    categoryId: CategoryId('recreation'),
+  );
+
 
   // ??????  SHOPPING
 
   factory SubCategory.shopping() => SubCategory(
         id: CategoryId('shopping'),
-        name: 'Compras (general)',
+        name: 'Shopping (general)',
         icon: 0xf016f,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -363,7 +366,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.clothes() => SubCategory(
         id: CategoryId('clothes'),
-        name: 'Ropa',
+        name: 'Clothes',
         icon: 0xf016f,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -371,7 +374,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.home() => SubCategory(
         id: CategoryId('home'),
-        name: 'Hogar',
+        name: 'Home',
         icon: 0xf0036,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -387,7 +390,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.healthAndBeauty() => SubCategory(
         id: CategoryId('healthAndBeauty'),
-        name: 'Cuidado y belleza',
+        name: 'Care and Beauty',
         icon: 0xf016f,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -395,7 +398,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.accessories() => SubCategory(
         id: CategoryId('accessories'),
-        name: 'Accesorios',
+        name: 'Accesories',
         icon: 0xf016f,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -403,7 +406,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.gifts() => SubCategory(
         id: CategoryId('gifts'),
-        name: 'Regalos',
+        name: 'Gifts',
         icon: 0xf61a,
         color: CategoryColors.blue,
         categoryId: CategoryId('shopping'),
@@ -413,7 +416,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.financial() => SubCategory(
         id: CategoryId('financial'),
-        name: 'Gastos financieros (general)',
+        name: 'Financial Expenses (general)',
         icon: 0xf58f,
         color: CategoryColors.green,
         categoryId: CategoryId('financial'),
@@ -421,7 +424,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.loans() => SubCategory(
         id: CategoryId('loans'),
-        name: 'Creditos',
+        name: 'Loans',
         icon: 0xf58f,
         color: CategoryColors.green,
         categoryId: CategoryId('financial'),
@@ -429,7 +432,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.creditCards() => SubCategory(
         id: CategoryId('creditCards'),
-        name: 'Tarjetas de crédito',
+        name: 'Credit Cards',
         icon: 0xe19f,
         color: CategoryColors.green,
         categoryId: CategoryId('financial'),
@@ -437,7 +440,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.assurances() => SubCategory(
         id: CategoryId('assurances'),
-        name: 'Seguros',
+        name: 'Assurance',
         icon: 0xf013e,
         color: CategoryColors.green,
         categoryId: CategoryId('financial'),
@@ -445,7 +448,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.taxes() => SubCategory(
         id: CategoryId('taxes'),
-        name: 'Impuestos',
+        name: 'Taxes',
         icon: 0xf6ce,
         color: CategoryColors.green,
         categoryId: CategoryId('financial'),
@@ -455,7 +458,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.education() => SubCategory(
         id: CategoryId('education'),
-        name: 'Educación (general)',
+        name: 'Education (general)',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -463,7 +466,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.books() => SubCategory(
         id: CategoryId('books'),
-        name: 'Libros',
+        name: 'Library',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -471,7 +474,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.courses() => SubCategory(
         id: CategoryId('courses'),
-        name: 'Cursos',
+        name: 'Courses',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -479,7 +482,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.educationalEvents() => SubCategory(
         id: CategoryId('educationalEvents'),
-        name: 'Eventos educativos',
+        name: 'Education Events',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -487,7 +490,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.university() => SubCategory(
         id: CategoryId('university'),
-        name: 'Universidad',
+        name: 'University',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -495,7 +498,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.educationLoan() => SubCategory(
         id: CategoryId('educationLoan'),
-        name: 'Crédito educativo',
+        name: 'Education Loan',
         icon: 63568,
         color: CategoryColors.deep_purple,
         categoryId: CategoryId('education'),
@@ -505,7 +508,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.contribution() => SubCategory(
         id: CategoryId('contribution'),
-        name: 'Contribución (general)',
+        name: 'Contribution (general)',
         icon: 983707,
         color: CategoryColors.pink,
         categoryId: CategoryId('contribution'),
@@ -513,15 +516,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.donations() => SubCategory(
         id: CategoryId('donations'),
-        name: 'Donaciones',
-        icon: 983707,
-        color: CategoryColors.pink,
-        categoryId: CategoryId('contribution'),
-      );
-
-  factory SubCategory.curchTithe() => SubCategory(
-        id: CategoryId('curchTithe'),
-        name: 'Diezmo',
+        name: 'Donations',
         icon: 983707,
         color: CategoryColors.pink,
         categoryId: CategoryId('contribution'),
@@ -529,7 +524,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.offering() => SubCategory(
         id: CategoryId('offering'),
-        name: 'Ofrendas',
+        name: 'Offering',
         icon: 983707,
         color: CategoryColors.pink,
         categoryId: CategoryId('contribution'),
@@ -537,59 +532,17 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.tips() => SubCategory(
         id: CategoryId('tips'),
-        name: 'Propinas',
+        name: 'Tips',
         icon: 983707,
         color: CategoryColors.pink,
         categoryId: CategoryId('contribution'),
-      );
-
-  // ??????  DEPENDENTS
-
-  factory SubCategory.dependents() => SubCategory(
-        id: CategoryId('dependents'),
-        name: 'Dependientes (general)',
-        icon: 58502,
-        color: CategoryColors.orange,
-        categoryId: CategoryId('dependents'),
-      );
-
-  factory SubCategory.familyDepenent() => SubCategory(
-        id: CategoryId('familyDepenent'),
-        name: 'Familiares dependientes',
-        icon: 58502,
-        color: CategoryColors.orange,
-        categoryId: CategoryId('dependents'),
-      );
-
-  factory SubCategory.allowance() => SubCategory(
-        id: CategoryId('allowance'),
-        name: 'Mesadas',
-        icon: 63036,
-        color: CategoryColors.orange,
-        categoryId: CategoryId('dependents'),
-      );
-
-  factory SubCategory.school() => SubCategory(
-        id: CategoryId('school'),
-        name: 'Colegio',
-        icon: 983342,
-        color: CategoryColors.orange,
-        categoryId: CategoryId('dependents'),
-      );
-
-  factory SubCategory.pets() => SubCategory(
-        id: CategoryId('pets'),
-        name: 'Mascotas',
-        icon: 983159,
-        color: CategoryColors.orange,
-        categoryId: CategoryId('dependents'),
       );
 
   // ??????  INVESTMENTS
 
   factory SubCategory.investments() => SubCategory(
         id: CategoryId('investments'),
-        name: 'Inversiones (general)',
+        name: 'Investments (general)',
         icon: 63513,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -597,7 +550,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.realEstate() => SubCategory(
         id: CategoryId('realEstate'),
-        name: 'Propiedad raiz',
+        name: 'Real Estate',
         icon: 983697,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -605,7 +558,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.stocks() => SubCategory(
         id: CategoryId('stocks'),
-        name: 'Mercado de valores',
+        name: 'Stocks',
         icon: 63513,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -613,7 +566,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.shares() => SubCategory(
         id: CategoryId('shares'),
-        name: 'Acciones',
+        name: 'Shares',
         icon: 63513,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -621,7 +574,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.financialInvestments() => SubCategory(
         id: CategoryId('financialInvestments'),
-        name: 'Inversiones financieras',
+        name: 'Financial Investments',
         icon: 63513,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -637,7 +590,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.crypto() => SubCategory(
         id: CategoryId('crypto'),
-        name: 'Criptomonedas',
+        name: 'Crypto',
         icon: 59060,
         color: CategoryColors.teal,
         categoryId: CategoryId('investments'),
@@ -647,27 +600,17 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.salary() => SubCategory(
         id: CategoryId('salary'),
-        name: 'Salario (general)',
+        name: 'Salary (general)',
         icon: 0xf58f,
         color: CategoryColors.amber,
         categoryId: CategoryId('salary'),
-      );
-
-  // !!!!!!!  HONORARIUM
-
-  factory SubCategory.honorarium() => SubCategory(
-        id: CategoryId('honorarium'),
-        name: 'Honorarios (general)',
-        icon: 0xf58f,
-        color: CategoryColors.red,
-        categoryId: CategoryId('honorarium'),
       );
 
   // !!!!!!!  RENT
 
   factory SubCategory.rental() => SubCategory(
         id: CategoryId('rental'),
-        name: 'Rentas de capital (general)',
+        name: 'Rent (general)',
         icon: 0xf58f,
         color: CategoryColors.blue_grey,
         categoryId: CategoryId('rental'),
@@ -677,37 +620,17 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.business() => SubCategory(
         id: CategoryId('business'),
-        name: 'Negocios (general)',
+        name: 'Bussiness (general)',
         icon: 0xf58f,
         color: CategoryColors.cyan,
         categoryId: CategoryId('business'),
-      );
-
-  // !!!!!!!  DIVIDENDS
-
-  factory SubCategory.dividends() => SubCategory(
-        id: CategoryId('dividends'),
-        name: 'Dividendos (general)',
-        icon: 0xf58f,
-        color: CategoryColors.indigo,
-        categoryId: CategoryId('dividends'),
-      );
-
-  // !!!!!!!  PENSIONS
-
-  factory SubCategory.pension() => SubCategory(
-        id: CategoryId('pension'),
-        name: 'Pensión (general)',
-        icon: 0xf58f,
-        color: CategoryColors.purple,
-        categoryId: CategoryId('pension'),
       );
 
   // !!!!!!!  OCASSIONAL
 
   factory SubCategory.occasional() => SubCategory(
         id: CategoryId('occasional'),
-        name: 'Ocasional (general)',
+        name: 'Occasional (general)',
         icon: 0xf58f,
         color: CategoryColors.blue,
         categoryId: CategoryId('occasional'),
@@ -717,7 +640,7 @@ class SubCategory extends CategoryModel {
 
   factory SubCategory.gift() => SubCategory(
         id: CategoryId('gift'),
-        name: 'Regalos (general)',
+        name: 'Gift (general)',
         icon: 0xf58f,
         color: CategoryColors.teal,
         categoryId: CategoryId('gift'),
@@ -734,7 +657,6 @@ class SubCategory extends CategoryModel {
     ...financialSubCategories,
     ...educationSubCategories,
     ...contributionSubCategories,
-    ...dependentsSubCategories,
     ...investmentsSubCategories,
     ...incomeSubCategories
   ];
@@ -742,7 +664,6 @@ class SubCategory extends CategoryModel {
   static List<SubCategory> housingSubCategories = [
     SubCategory.housing(),
     SubCategory.rent(),
-    SubCategory.morgage(),
     SubCategory.housingServices(),
     SubCategory.admin(),
     SubCategory.houseMaintenance(),
@@ -825,17 +746,8 @@ class SubCategory extends CategoryModel {
   static List<SubCategory> contributionSubCategories = [
     SubCategory.contribution(),
     SubCategory.donations(),
-    SubCategory.curchTithe(),
     SubCategory.offering(),
     SubCategory.tips(),
-  ];
-
-  static List<SubCategory> dependentsSubCategories = [
-    SubCategory.dependents(),
-    SubCategory.familyDepenent(),
-    SubCategory.allowance(),
-    SubCategory.school(),
-    SubCategory.pets(),
   ];
 
   static List<SubCategory> investmentsSubCategories = [
@@ -850,11 +762,8 @@ class SubCategory extends CategoryModel {
 
   static List<SubCategory> incomeSubCategories = [
     SubCategory.salary(),
-    SubCategory.honorarium(),
     SubCategory.rental(),
     SubCategory.business(),
-    SubCategory.dividends(),
-    SubCategory.pension(),
     SubCategory.occasional(),
     SubCategory.gift(),
   ];

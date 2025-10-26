@@ -92,7 +92,7 @@ class _MainAppScreenState extends State<MainAppScreen> {
                         cubit.onSelectedPageIndexChanged(1);
                       },
                       icon: Icons.pie_chart_outline,
-                      iconSelected: Icons.pie_chart,
+                      iconSelected:   Icons.pie_chart,
                     ),
                     Expanded(
                       child: RawMaterialButton(

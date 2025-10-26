@@ -61,8 +61,8 @@ class _EditBudgetScreenState extends State<EditBudgetScreen> {
                 children: [
                   if ([
                     state.budget?.id.value != 'inv',
-                    state.budget?.id.value != 'seg',
-                    state.budget?.id.value != 'dar'
+                    state.budget?.id.value != 'sec',
+                    state.budget?.id.value != 'con'
                   ].flatten())
                     GestureDetector(
                       child: Icon(
@@ -102,41 +102,49 @@ class _EditBudgetScreenState extends State<EditBudgetScreen> {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
-          title: Text(
-            state.isEditMode
-                ? AppLocalizations.of(context)!.butgets_edit_budget
-                : AppLocalizations.of(context)!.butgets_new_budget,
-          ),
-          actions: [
-            if ([
-              state.budget?.id.value != 'inv',
-              state.budget?.id.value != 'seg',
-              state.budget?.id.value != 'dar'
-            ].flatten())
-              IconButton(
-                icon: Icon(
-                  Icons.delete_outline,
-                  color: AppColors.red,
+          appBar: PreferredSize(
+            preferredSize: Size.fromHeight(kToolbarHeight),
+            child: ClipRRect(
+              borderRadius: BorderRadius.vertical(
+                bottom: Radius.circular(20), // Adjust the value as needed
+              ),
+              child: AppBar(
+                title: Text(
+                  state.isEditMode
+                      ? AppLocalizations.of(context)!.butgets_edit_budget
+                      : AppLocalizations.of(context)!.butgets_new_budget,
                 ),
-                onPressed: () {
-                  bloc.add(BudgetDeleted());
-                  AppNavigator.navigateBack(context);
-                },
+                actions: [
+                  if ([
+                    state.budget?.id.value != 'inv',
+                    state.budget?.id.value != 'sec',
+                    state.budget?.id.value != 'con'
+                  ].flatten())
+                    IconButton(
+                      icon: Icon(
+                        Icons.delete_outline,
+                        color: AppColors.red,
+                      ),
+                      onPressed: () {
+                        bloc.add(BudgetDeleted());
+                        AppNavigator.navigateBack(context);
+                      },
+                    ),
+                  IconButton(
+                    icon: Icon(
+                      Icons.check,
+                    ),
+                    onPressed: () {
+                      if (state.budget!.name.isEmpty) return;
+                      bloc.add(BudgetSaved());
+                      AppNavigator.navigateBack(context);
+                    },
+                  ),
+                ],
               ),
-            IconButton(
-              icon: Icon(
-                Icons.check,
-              ),
-              onPressed: () {
-                if (state.budget!.name.isEmpty) return;
-                bloc.add(BudgetSaved());
-                AppNavigator.navigateBack(context);
-              },
             ),
-          ],
-        ),
-        body: _buildBody(context, state),
+          ),
+          body: _buildBody(context, state),
       );
     }
   }

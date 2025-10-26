@@ -23,13 +23,13 @@ class ExpensesScreen extends StatelessWidget {
               if (Platform.isIOS)
                 CupertinoSliverNavigationBar(
                   stretch: true,
-                  largeTitle: Text('Egresos'),
+                  largeTitle: Text('Expenses'),
                   previousPageTitle: AppLocalizations.of(context)!.misc_back,
                 ),
               if (Platform.isAndroid)
                 SliverAppBar(
                   title: Text(
-                    'Egresos',
+                    'Expenses',
                   ),
                   elevation: 0.5,
                   floating: true,

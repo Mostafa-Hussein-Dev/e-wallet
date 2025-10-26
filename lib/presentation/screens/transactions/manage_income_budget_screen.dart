@@ -55,9 +55,17 @@ class _ManageIncomeBudgetScreenState extends State<ManageIncomeBudgetScreen> {
         hasAbbreviation = false;
       }
       return Scaffold(
-        appBar: AppBar(
-          title: Text('Detalle'),
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
+          title: Text('Details'),
         ),
+    ),
+          ),
         body: SingleChildScrollView(
           child: Padding(
             padding: const EdgeInsets.all(8.0),

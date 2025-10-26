@@ -19,6 +19,7 @@ class TransactionsScreen extends StatefulWidget {
 }
 
 class _TransactionssScreenState extends State<TransactionsScreen> {
+
   late TransactionsBloc bloc;
   late DateBloc dateBloc;
 
@@ -102,7 +103,7 @@ class _TransactionssScreenState extends State<TransactionsScreen> {
                     vertical: MediaQuery.of(context).size.height / 3,
                   ),
                   child: Text(
-                    'No hay transacciones\nen $dateString.',
+                    'No transactions\nin $dateString.',
                     style: TextStyle(
                       color: AppColors.greyDisabled,
                       fontSize: 20,

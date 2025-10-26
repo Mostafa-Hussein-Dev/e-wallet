@@ -67,7 +67,13 @@ class _EditSubCategoryNameScreenState extends State<EditSubCategoryNameScreen> {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(AppLocalizations.of(context)!.misc_name),
           actions: [
             IconButton(
@@ -84,6 +90,8 @@ class _EditSubCategoryNameScreenState extends State<EditSubCategoryNameScreen> {
             ),
           ],
         ),
+    ),
+          ),
         body: EditCategoryNameContent(
           textEditingController: textEditingController,
         ),

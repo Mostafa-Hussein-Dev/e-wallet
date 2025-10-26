@@ -14,7 +14,7 @@ class ExpensesByCategory extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Por categoría',
+      title: 'By Category',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return PieChartWidget(
@@ -30,7 +30,7 @@ class ExpensesByCategory extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

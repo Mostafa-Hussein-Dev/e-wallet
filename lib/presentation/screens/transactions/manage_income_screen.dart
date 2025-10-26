@@ -54,14 +54,20 @@ class _ManageIncomeScreenState extends State<ManageIncomeScreen> {
       );
     } else {
       return Scaffold(
-        appBar: AppBar(
-          title: Text('Administrar'),
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+        child: AppBar(
+          title: Text('Administrator'),
           actions: [
             Padding(
               padding: const EdgeInsets.only(right: 8.0),
               child: TextButton(
                 child: Text(
-                  'Hecho',
+                  'Advance',
                   style: TextStyle(
                     color: state.isDoneEnabled
                         ? Platform.isIOS
@@ -83,12 +89,14 @@ class _ManageIncomeScreenState extends State<ManageIncomeScreen> {
             ),
           ],
         ),
+    ),
+          ),
         body: SingleChildScrollView(
           child: Column(
             children: [
               const SizedBox(height: kDefaultPadding),
               // ? Option 1
-              Text('Ingreso'),
+              Text('Income'),
               const SizedBox(height: 8),
               Text(
                 widget.transaction.amount.toCurrencyFormat(),
@@ -105,7 +113,7 @@ class _ManageIncomeScreenState extends State<ManageIncomeScreen> {
                   children: [
                     Column(
                       children: [
-                        Text('Administrado'),
+                        Text('Administer'),
                         const SizedBox(height: 8),
                         Text(
                           state.managedAmount!.toCurrencyFormat(),
@@ -119,7 +127,7 @@ class _ManageIncomeScreenState extends State<ManageIncomeScreen> {
                     ),
                     Column(
                       children: [
-                        Text('Pendiente'),
+                        Text('Pending'),
                         const SizedBox(height: 8),
                         Text(
                           state.pendingAmount!.toCurrencyFormat(),
@@ -193,8 +201,7 @@ class _ManageIncomeScreenState extends State<ManageIncomeScreen> {
               Padding(
                 padding: const EdgeInsets.all(kDefaultPadding).copyWith(top: 0),
                 child: Text(
-                  'Asigna un porcentaje de tu ingreso a cada uno de tus presupuestos',
-                  style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
+                  'Allocate a percentage of your income to each of your budgets',                  style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
                   textAlign: TextAlign.center,
                 ),
               ),

@@ -16,9 +16,17 @@ class SelectCategoryTypeScreen extends StatelessWidget {
 
   Widget _buildState(BuildContext context, EditCategoryScreenState state) {
     return Scaffold(
-      appBar: AppBar(
+        appBar: PreferredSize(
+        preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child:  AppBar(
         title: Text(AppLocalizations.of(context)!.misc_type),
       ),
+    ),
+        ),
       body: ListView(
         shrinkWrap: true,
         children: [

@@ -1,57 +1,34 @@
 {
   "project_info": {
-    "project_number": "855813634611",
-    "project_id": "budget-53321",
-    "storage_bucket": "budget-53321.appspot.com"
+    "project_number": "92382272908",
+    "project_id": "buget-tracker-12f41",
+    "storage_bucket": "buget-tracker-12f41.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:855813634611:android:63c703fa38d85ca30f4146",
+        "mobilesdk_app_id": "1:92382272908:android:c8df35afc46df776dd4aa9",
         "android_client_info": {
-          "package_name": "com.example.budgets"
+          "package_name": "com.example.E_Wallet"
         }
       },
       "oauth_client": [
         {
-          "client_id": "855813634611-8gsocrerjgd1k3q8fdmjffeeqhcj4hrj.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.example.budgets",
-            "certificate_hash": "9b4830fde9f925f826e126477184dd6c1112c739"
-          }
-        },
-        {
-          "client_id": "855813634611-bhs4ge4lgpamt1ghh4itb01g8lbhrjtv.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.example.budgets",
-            "certificate_hash": "80ca531be76aab7e8c5658e6da923acedf0d591c"
-          }
-        },
-        {
-          "client_id": "855813634611-incgnnipar4s3l8ghnfjfl2ctbmub7kd.apps.googleusercontent.com",
+          "client_id": "92382272908-mnhcrsf1j14ekeolki5c4obiqr5pddp8.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyBfG75nSEYmsBhgPa39AbJ1ovZcr4daYGo"
+          "current_key": "AIzaSyBC06p1oSBTWcC5bLHufs_y-fLYTmHKDq0"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "855813634611-incgnnipar4s3l8ghnfjfl2ctbmub7kd.apps.googleusercontent.com",
+              "client_id": "92382272908-mnhcrsf1j14ekeolki5c4obiqr5pddp8.apps.googleusercontent.com",
               "client_type": 3
-            },
-            {
-              "client_id": "855813634611-aol3bh3ce1rrt1ki204ldim4f2b51a5l.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.example.budgets"
-              }
             }
           ]
         }

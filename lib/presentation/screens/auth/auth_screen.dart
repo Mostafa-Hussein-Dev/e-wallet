@@ -70,12 +70,12 @@ class _AuthScreenState extends State<AuthScreen> {
                 padding: const EdgeInsets.all(kDefaultPadding),
                 child: Column(
                   children: [
-                    Icon(
-                      Icons.donut_large,
-                      size: 150,
-                      color: AppColors.primaryColor,
+                    Image.asset(
+                      'assets/images/launch_image.png', // Path to your image asset
+                      width: 150, // Width of the image
+                      height: 150, // Height of the image
                     ),
-                    SizedBox(height: 24),
+                    SizedBox(height: 40),
                     Text(
                       state.isCreateAccountMode
                           ? AppLocalizations.of(context)!
@@ -124,30 +124,6 @@ class _AuthScreenState extends State<AuthScreen> {
                               .read<AuthScreenCubit>()
                               .onSignInWithGoogle(),
                         ),
-                        // LoginButton(
-                        //   imagePath: 'assets/images/google_icon.png',
-                        //   onTap: () => context
-                        //       .read<AuthScreenCubit>()
-                        //       .onSignInWithGoogle(),
-                        // ),
-                        // SizedBox(
-                        //   width: 20,
-                        // ),
-                        // LoginButton(
-                        //   imagePath: 'assets/images/facebook_icon.png',
-                        //   onTap: () => context
-                        //       .read<AuthScreenCubit>()
-                        //       .onSignInWithFacebook(),
-                        // ),
-                        // SizedBox(
-                        //   width: 20,
-                        // ),
-                        // LoginButton(
-                        //   imagePath: 'assets/images/anonymous_icon.png',
-                        //   onTap: () => context
-                        //       .read<AuthScreenCubit>()
-                        //       .onSignInAnonymously(),
-                        // ),
                       ],
                     ),
                     SizedBox(

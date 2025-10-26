@@ -15,7 +15,7 @@ class IncomesByType extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Por tipo',
+      title: 'By Type',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return Column(
@@ -37,7 +37,7 @@ class IncomesByType extends StatelessWidget {
                     style: TextStyle(color: AppColors.white),
                   ),
                 ),
-                title: Text('Ingresos Activos'),
+                title: Text('Active Incomes'),
                 trailing: Text(state.activeIncomes.toCurrencyFormat()),
               ),
               ListTile(
@@ -56,7 +56,7 @@ class IncomesByType extends StatelessWidget {
                     style: TextStyle(color: AppColors.white),
                   ),
                 ),
-                title: Text('Ingresos Pasivos'),
+                title: Text('Passive Incomes'),
                 trailing: Text(state.pasiveIncomes.toCurrencyFormat()),
               ),
               const Divider(),
@@ -89,7 +89,7 @@ class IncomesByType extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

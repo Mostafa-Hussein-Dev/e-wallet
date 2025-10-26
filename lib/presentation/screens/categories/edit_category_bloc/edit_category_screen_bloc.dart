@@ -114,7 +114,7 @@ class EditCategoryScreenBloc
     );
     on<SubcategoryAdded>(
       (event, emit) async => createSubCategory(
-        name: 'Nueva subcategoria',
+        name: 'New Sub-Category',
         icon: state.category!.icon,
         color: state.category!.color,
         categoryId: state.category!.id,

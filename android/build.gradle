@@ -1,22 +1,21 @@
 buildscript {
-    ext.kotlin_version = '1.6.10'
+    ext.kotlin_version = '1.8.20' // Updated Kotlin version
     repositories {
         google()
-        jcenter()
+        mavenCentral() // Replaced deprecated jcenter()
     }
 
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.0.0'
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-        classpath 'com.google.gms:google-services:4.3.10'
-
+        classpath 'com.android.tools.build:gradle:7.4.2' // Updated Gradle plugin version
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version" // Kotlin plugin
+        classpath 'com.google.gms:google-services:4.3.15' // Updated Google services plugin
     }
 }
 
 allprojects {
     repositories {
         google()
-        jcenter()
+        mavenCentral() // Replaced deprecated jcenter()
     }
 }
 

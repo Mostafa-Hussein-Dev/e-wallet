@@ -58,7 +58,7 @@ class EditTransactionScreenBloc
             isLoading: false,
             account: optionOf(event.accounts.first),
             budget: optionOf(
-              event.budgets.firstWhere((account) => account.id.value == 'seg'),
+              event.budgets.firstWhere((account) => account.id.value == 'sec'),
             ),
             budgets: event.budgets,
           ),

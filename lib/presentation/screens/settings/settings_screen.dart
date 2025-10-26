@@ -23,6 +23,7 @@ class SettingsScreen extends StatelessWidget {
             CupertinoSliverNavigationBar(
               stretch: true,
               largeTitle: Text(AppLocalizations.of(context)!.misc_settings),
+             /*
               trailing: GestureDetector(
                 child: Icon(
                   CupertinoIcons.restart,
@@ -31,6 +32,7 @@ class SettingsScreen extends StatelessWidget {
                 ),
                 onTap: () => _showResetOption(context, Platform.isIOS),
               ),
+              */
             ),
             SliverToBoxAdapter(
               child: SettingsContent(),
@@ -41,10 +43,17 @@ class SettingsScreen extends StatelessWidget {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(
             AppLocalizations.of(context)!.misc_settings,
           ),
+          /*
           actions: [
             IconButton(
               onPressed: () => _showResetOption(context, false),
@@ -52,8 +61,10 @@ class SettingsScreen extends StatelessWidget {
                 Icons.restart_alt,
               ),
             )
-          ],
+          ],*/
         ),
+    ),
+          ),
         body: SettingsContent(),
       );
     }
@@ -116,6 +127,7 @@ class SettingsContent extends StatelessWidget {
   }
 }
 
+/*
 Future<void> _showResetOption(
   BuildContext context,
   bool isIOS,
@@ -152,12 +164,11 @@ Future<void> _showResetOption(
           ),
         ),
         title: Text(
-          'Restablecer datos de fabrica',
+          'Reset to Factory Data',
           textAlign: TextAlign.center,
         ),
         content: Text(
-          'Los datos guardados serán eliminados y se restablecerán los datos de fábrica.',
-        ),
+          'The saved data will be deleted and the factory data will be reset.',        ),
         actions: [
           TextButton(
             onPressed: () {
@@ -165,15 +176,16 @@ Future<void> _showResetOption(
               context.read<SettingsBloc>().add(ResetFromFactoryRequested());
             },
             child: Text(
-              'Restablecer',
+              'Restore',
               style: TextStyle(color: AppColors.red),
             ),
           ),
           TextButton(
             onPressed: Navigator.of(context).pop,
-            child: Text('Cerrar'),
+            child: Text('Close'),
           ),
         ],
       ),
     );
 }
+*/

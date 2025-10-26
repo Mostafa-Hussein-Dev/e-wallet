@@ -22,18 +22,26 @@ class SelectAccountScreen extends StatelessWidget {
 
   Widget _buildState(BuildContext context, EditTransactionScreenState state) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Cuenta'),
+        appBar: PreferredSize(
+        preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child:  AppBar(
+        title: Text('Account'),
         actions: [
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: TextButton(
-              child: Text('Editar'),
+              child: Text('Edit'),
               onPressed: () => AppNavigator.navigateToAccountsPage(context),
             ),
           ),
         ],
       ),
+    ),
+        ),
       body: ListView(
         shrinkWrap: true,
         children: [
@@ -45,7 +53,7 @@ class SelectAccountScreen extends StatelessWidget {
               bottom: 8,
             ),
             child: Text(
-              'CUENTAS',
+              'Accounts',
               style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
               textAlign: TextAlign.start,
             ),

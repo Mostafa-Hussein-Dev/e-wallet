@@ -4,7 +4,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_gen/gen_l10n/app_localizations.dart';
-import 'package:flutter_iconpicker/flutter_iconpicker.dart';
+//import 'package:flutter_iconpicker/flutter_iconpicker.dart';
 import 'package:flutter_material_color_picker/flutter_material_color_picker.dart';
 
 import '../../../core/categories/domain.dart';
@@ -79,7 +79,13 @@ class _EditCategoryScreenState extends State<EditCategoryScreen> {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(
             state.isEditMode
                 ? AppLocalizations.of(context)!.categories_edit_category
@@ -109,6 +115,8 @@ class _EditCategoryScreenState extends State<EditCategoryScreen> {
             ),
           ],
         ),
+    ),
+          ),
         body: _buildBody(context, state),
       );
     }
@@ -329,13 +337,14 @@ Future<void> _showEditOptions(
     context: context,
     builder: (BuildContext context) => CupertinoActionSheet(
       actions: <CupertinoActionSheetAction>[
-        CupertinoActionSheetAction(
+        /*CupertinoActionSheetAction(
           child: Text(AppLocalizations.of(context)!.global_change_icon),
           onPressed: () {
             Navigator.pop(context);
-            _pickIcon(context, bloc);
+            //_pickIcon(context, bloc);
           },
         ),
+         */
         CupertinoActionSheetAction(
           child: Text(AppLocalizations.of(context)!.global_change_color),
           onPressed: () {
@@ -386,6 +395,7 @@ Future _pickColor(
   );
 }
 
+/*
 Future<void> _pickIcon(
   BuildContext context,
   EditCategoryScreenBloc bloc,
@@ -414,3 +424,4 @@ Future<void> _pickIcon(
     bloc.add(IconUpdated(icon.codePoint));
   }
 }
+*/

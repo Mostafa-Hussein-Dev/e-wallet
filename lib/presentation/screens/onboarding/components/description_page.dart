@@ -14,16 +14,16 @@ class DescriptionPage extends StatelessWidget {
     return Column(
       children: [
         Padding(
-          padding: const EdgeInsets.only(top: 100.0),
+          padding: const EdgeInsets.only(top: 120.0),
           child: Image.asset(
             imagePath,
-            width: 300,
+            width: 200,
             height: 300,
           ),
         ),
         Expanded(
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 30),
+            padding: const EdgeInsets.symmetric(horizontal: 18),
             alignment: Alignment.center,
             child: Text(
               text,

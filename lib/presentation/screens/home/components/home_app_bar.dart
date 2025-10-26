@@ -14,7 +14,7 @@ class HomeAppBar extends StatelessWidget {
     return SliverAppBar(
       backgroundColor: AppColors.primaryColor,
       title: Text(
-        'B u d g e t s',
+        'E-Wallet',
         style: TextStyle(color: AppColors.white),
       ),
       pinned: true,
@@ -45,7 +45,7 @@ class HomeAppBar extends StatelessWidget {
                       onTap: () => AppNavigator.navigateToProfilePage(context),
                       child: ClipOval(
                         // ignore: sized_box_for_whitespace
-                        child: Container(height: 32, width: 32, child: image),
+                        child: Container(height: 50, width: 50, child: image),
                       ),
                     );
                   },
@@ -54,13 +54,6 @@ class HomeAppBar extends StatelessWidget {
             )
           : null,
       actions: [
-        IconButton(
-          onPressed: () {},
-          icon: Icon(
-            Icons.notifications_on,
-            color: Colors.white,
-          ),
-        ),
         if (Platform.isAndroid)
           Observer<HomeScreenBloc, HomeScreenState>(
             onSuccess: (context, state) {
@@ -84,14 +77,14 @@ class HomeAppBar extends StatelessWidget {
               return InkWell(
                 onTap: () => AppNavigator.navigateToProfilePage(context),
                 child: Padding(
-                  padding: const EdgeInsets.all(10.0),
+                  padding: const EdgeInsets.all(8.0),
                   child: Container(
                     clipBehavior: Clip.hardEdge,
-                    height: 32,
-                    width: 32,
+                    height: 60,
+                    width: 60,
                     decoration: BoxDecoration(shape: BoxShape.circle),
                     child: FittedBox(
-                      fit: BoxFit.fitHeight,
+                      fit: BoxFit.cover, // Ensures the image is not cropped
                       child: image,
                     ),
                   ),

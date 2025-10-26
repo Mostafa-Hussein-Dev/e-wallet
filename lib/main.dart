@@ -56,7 +56,7 @@ class _MyAppState extends State<MyApp> {
         ),
       ],
       child: MaterialApp(
-        title: 'Budgets App',
+        title: 'E -Wallet App',
         debugShowCheckedModeBanner: false,
         localizationsDelegates: const [
           AppLocalizations.delegate,
@@ -65,8 +65,7 @@ class _MyAppState extends State<MyApp> {
           GlobalCupertinoLocalizations.delegate,
         ],
         supportedLocales: const [
-          Locale('en', ''), // English, no country code
-          Locale('es', ''), // Spanish, no country code
+          Locale('en'), // English, no country code
         ],
         builder: (context, child) {
           // This custom MediaQuery forces the app to ignore any

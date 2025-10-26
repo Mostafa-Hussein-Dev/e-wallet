@@ -20,13 +20,13 @@ class GetStarted extends StatelessWidget {
         children: [
           Image.asset(
             'assets/images/logo.png',
-            width: 250,
-            height: 250,
+            width: 200,
+            height: 200,
           ),
-          SizedBox(height: 20),
+          SizedBox(height: 120),
           Text(
             AppLocalizations.of(context)!.onboarding_get_started_ready,
-            style: Theme.of(context).textTheme.headline3,
+            style: Theme.of(context).textTheme.headline4,
             textAlign: TextAlign.center,
           ),
           SizedBox(height: 60),

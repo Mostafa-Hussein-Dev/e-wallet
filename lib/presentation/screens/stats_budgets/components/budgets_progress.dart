@@ -20,7 +20,7 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Progreso',
+      title: 'Progress',
       content: Column(
         children: [
           Observer<StatsBloc, StatsState>(
@@ -32,14 +32,14 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Text(
-                        'PRESUPUESTO',
+                        'Budgets',
                         style: Theme.of(context)
                             .textTheme
                             .caption!
                             .copyWith(fontWeight: FontWeight.bold),
                       ),
                       Text(
-                        'GASTADO / PRESUPUESTADO',
+                        'SPENT / BUDGET',
                         style: Theme.of(context)
                             .textTheme
                             .caption!
@@ -102,7 +102,7 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Total presupuestado'),
+                      Text('Total Budgeted'),
                       Text(state.incomes.toCurrencyFormat()),
                     ],
                   ),
@@ -110,7 +110,7 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text('Total gastado'),
+                      Text('Total Spent'),
                       Text(state.expenses.toCurrencyFormat()),
                     ],
                   ),
@@ -119,7 +119,7 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Text(
-                        'Total ahorros',
+                        'Total Savings',
                         style: TextStyle(fontWeight: FontWeight.bold),
                       ),
                       Text(
@@ -140,7 +140,7 @@ class _BudgetsProgressState extends State<BudgetsProgress> {
               return Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: Text(
-                  'No hay transacciones en $dateString',
+                  'No Transactions in $dateString',
                   style: TextStyle(color: AppColors.greyDisabled),
                 ),
               );

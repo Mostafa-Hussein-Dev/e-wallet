@@ -60,9 +60,9 @@ class _EditAccountScreenState extends State<EditAccountScreen> {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   if ([
-                    state.account?.id.value != 'bank',
-                    state.account?.id.value != 'cash',
-                    state.account?.id.value != 'wallet',
+                    state.account?.id.value != 'Bank',
+                    state.account?.id.value != 'Cash',
+                    state.account?.id.value != 'Wallet',
                     state.isEditMode
                   ].flatten())
                     GestureDetector(
@@ -103,7 +103,13 @@ class _EditAccountScreenState extends State<EditAccountScreen> {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(
             state.isEditMode
                 ? AppLocalizations.of(context)!.accounts_edit_account
@@ -111,9 +117,9 @@ class _EditAccountScreenState extends State<EditAccountScreen> {
           ),
           actions: [
             if ([
-              state.account?.id.value != 'bank',
-              state.account?.id.value != 'cash',
-              state.account?.id.value != 'wallet',
+              state.account?.id.value != 'Bank',
+              state.account?.id.value != 'Cash',
+              state.account?.id.value != 'Wallet',
               state.isEditMode
             ].flatten())
               IconButton(
@@ -138,6 +144,8 @@ class _EditAccountScreenState extends State<EditAccountScreen> {
             ),
           ],
         ),
+    ),
+          ),
         body: _buildBody(context, state),
       );
     }

@@ -31,7 +31,7 @@ class _HomeHeaderState extends State<HomeHeader> {
 
 class _HomeHeaderDelegate extends SliverPersistentHeaderDelegate {
   static const double _defaultElevation = 4.0;
-  static const double _defaultHeaderHeight = 148;
+  static const double _defaultHeaderHeight = 160;
   static const double _mainCardHeight = 110;
   static const double _topPadding = 50;
 
@@ -145,12 +145,20 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
             children: [
               Positioned.fill(
                 bottom: 50 * widget.opacity,
-                child: Container(
+                child: PreferredSize(
+                  preferredSize: Size.fromHeight(kToolbarHeight),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.vertical(
+                      bottom: Radius.circular(30), // Adjust the value as needed
+                    ),
+                    child: Container(
                   color: AppColors.primaryColor,
                 ),
               ),
+              ),
+              ),
               Positioned(
-                top: 12,
+                top: 0,
                 left: 0,
                 right: 0,
                 child: Transform(
@@ -159,34 +167,37 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                     ..setEntry(3, 2, 0.001)
                     ..rotateX(widget.percent!)
                     ..scale(headerOpacity.clamp(0.8, 1)),
-                  child: Column(
+                  child: Center(
+                      child: Column(
                     children: [
-                      Text(
-                        AppLocalizations.of(context)!.misc_balance,
-                        style: TextStyle(
-                          fontSize: 12,
-                          color:
-                              AppColors.white.withOpacity(0.5 * headerOpacity),
+                      Center(
+                        child: Text(
+                          AppLocalizations.of(context)!.misc_balance,
+                          style: TextStyle(
+                            fontSize: 14,
+                            color: AppColors.white.withOpacity(0.65 * headerOpacity),
+                          ),
                         ),
                       ),
+
                       Text(
                         state.balance.toCurrencyFormat(),
                         style: TextStyle(
-                          fontSize: 40,
+                          fontSize: 50,
                           fontWeight: FontWeight.bold,
                           color:
-                              AppColors.white.withOpacity(0.9 * headerOpacity),
+                              AppColors.white.withOpacity(1 * headerOpacity),
                         ),
                       ),
                       FittedBox(
                         fit: BoxFit.fitWidth,
                         child: Container(
-                          height: 30,
+                          height: 35,
                           constraints: BoxConstraints(minWidth: 200),
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(20),
                             color: AppColors.white
-                                .withOpacity(0.2 * headerOpacity),
+                                .withOpacity(0.1 * headerOpacity),
                           ),
                           child: Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -196,7 +207,7 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                                 icon: Icon(
                                   Icons.chevron_left,
                                   color: AppColors.white
-                                      .withOpacity(0.5 * headerOpacity),
+                                      .withOpacity(0.9 * headerOpacity),
                                 ),
                                 onPressed: () =>
                                     dateBloc.add(MonthDecremented()),
@@ -208,7 +219,7 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                                 ).format(state.date),
                                 style: TextStyle(
                                   color: AppColors.white
-                                      .withOpacity(0.5 * headerOpacity),
+                                      .withOpacity(0.9 * headerOpacity),
                                 ),
                               ),
                               IconButton(
@@ -216,7 +227,7 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                                 icon: Icon(
                                   Icons.chevron_right,
                                   color: AppColors.white
-                                      .withOpacity(0.5 * headerOpacity),
+                                      .withOpacity(0.9 * headerOpacity),
                                 ),
                                 onPressed: () =>
                                     dateBloc.add(MonthIncremented()),
@@ -226,7 +237,7 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                         ),
                       ),
                     ],
-                  ),
+                  )),
                 ),
               ),
               Positioned(
@@ -243,12 +254,15 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       MiniCard(
+
                         icon: Icons.arrow_downward_rounded,
                         title: AppLocalizations.of(context)!
                             .misc_incomes
                             .toUpperCase(),
                         amount: state.incomes,
                         opacity: widget.opacity,
+                          iconColor: AppColors.white,
+                          iconBackgroundColor: AppColors.iconRed,
                       ),
                       MiniCard(
                         icon: Icons.arrow_upward_rounded,
@@ -257,6 +271,8 @@ class _AnimatedHeaderState extends State<AnimatedHeader>
                             .toUpperCase(),
                         amount: state.expenses,
                         opacity: widget.opacity,
+                        iconColor: AppColors.white,
+                        iconBackgroundColor: AppColors.iconGreen,
                       ),
                     ],
                   ),

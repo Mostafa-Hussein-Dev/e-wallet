@@ -12,34 +12,38 @@ class TrailingProgressBars extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return  Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        ListView.builder(
-          shrinkWrap: true,
-          physics: NeverScrollableScrollPhysics(),
-          padding: EdgeInsets.only(top: 8),
-          itemCount: 6,
-          itemBuilder: (BuildContext context, int index) {
-            final budgetData = data[index];
-            return Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                AnimatedProgressBar(
-                  currentValue: budgetData.percent,
-                  displayText: '',
-                  backgroundColor: AppColors.greyDisabled.withOpacity(0.5),
-                  borderRadius: BorderRadius.circular(20),
-                  size: 4,
-                  changeColorValue: 105,
-                  changeProgressColor: AppColors.red.withOpacity(0.6),
-                  displayTextStyle: TextStyle(color: Colors.transparent),
-                ),
-                SizedBox(height: 4),
-              ],
-            );
-          },
+        SizedBox(
+          height: 50, // Specify a fixed height
+          child: ListView.builder(
+            shrinkWrap: true,
+            physics: NeverScrollableScrollPhysics(),
+            padding: EdgeInsets.only(top: 8),
+            itemCount: 5,
+            itemBuilder: (BuildContext context, int index) {
+              final budgetData = data[index];
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  AnimatedProgressBar(
+                    currentValue: budgetData.percent,
+                    displayText: '',
+                    backgroundColor: AppColors.greyDisabled.withOpacity(0.5),
+                    borderRadius: BorderRadius.circular(20),
+                    size: 4,
+                    changeColorValue: 105,
+                    changeProgressColor: AppColors.red.withOpacity(0.6),
+                    displayTextStyle: TextStyle(color: Colors.transparent),
+                  ),
+                  SizedBox(height: 4),
+                ],
+              );
+            },
+          ),
         ),
+
       ],
     );
   }

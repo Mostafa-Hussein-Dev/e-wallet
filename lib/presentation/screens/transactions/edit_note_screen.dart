@@ -42,14 +42,20 @@ class _EditNoteScreenState extends State<EditNoteScreen> {
 
   Widget _buildState(BuildContext context, EditTransactionScreenState state) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Nota'),
+        appBar: PreferredSize(
+        preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
+        title: Text('Note'),
         actions: [
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: TextButton(
               child: Text(
-                'Listo',
+                'Save Note',
                 style: TextStyle(
                   color:
                       Platform.isIOS ? AppColors.primaryColor : AppColors.white,
@@ -65,6 +71,8 @@ class _EditNoteScreenState extends State<EditNoteScreen> {
           ),
         ],
       ),
+    ),
+        ),
       body: Column(
         children: [
           SizedBox(height: 50),
@@ -81,7 +89,7 @@ class _EditNoteScreenState extends State<EditNoteScreen> {
               alignLabelWithHint: true,
               label: Center(
                 child: Text(
-                  'Agregar nota',
+                  'Add Note',
                 ),
               ),
               labelStyle: TextStyle(

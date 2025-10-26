@@ -52,10 +52,10 @@ class Account extends Entity<AccountId> {
   }
 
   String get typeAsString {
-    if (type == AccountType.bank) return 'Cuenta bancaria';
-    if (type == AccountType.cash) return 'Efectivo';
-    if (type == AccountType.wallet) return 'Billetera';
-    return 'Cuenta bancaria';
+    if (type == AccountType.bank) return 'Bank';
+    if (type == AccountType.cash) return 'Cash';
+    if (type == AccountType.wallet) return 'Wallet';
+    return 'Bank';
   }
 
   factory Account.empty() => Account(
@@ -66,26 +66,23 @@ class Account extends Entity<AccountId> {
 
   factory Account.bank() => Account(
         id: AccountId('bank'),
-        name: 'Cuenta bancaria',
+        name: 'Bank',
         type: AccountType.bank,
         color: AppColors.primaryColor.value,
-        // imageUrl: AccountDefaultLogos.bancolombia,
       );
 
   factory Account.cash() => Account(
         id: AccountId('cash'),
-        name: 'Efectivo',
+        name: 'Cash',
         type: AccountType.cash,
         color: AppColors.primaryColor.value,
-        // imageUrl: AccountDefaultLogos.cash,
       );
 
   factory Account.wallet() => Account(
         id: AccountId('wallet'),
-        name: 'Billetera',
+        name: 'Wallet',
         type: AccountType.wallet,
         color: AppColors.primaryColor.value,
-        // imageUrl: AccountDefaultLogos.wallet,
       );
 
   static List<Account> get defaultAccounts {

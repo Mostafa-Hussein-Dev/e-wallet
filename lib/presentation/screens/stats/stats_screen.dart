@@ -45,19 +45,19 @@ class _StatsScreenState extends State<StatsScreen> {
                 delegate: DateFilterDelegate(),
               ),
               StatsCard(
-                title: 'INGRESOS',
+                title: 'INCOMES',
                 amount: state.incomes,
                 trailing: TrailingPieChart(data: state.incomeCategoriesData),
                 onTap: () => AppNavigator.navigateToIncomesPage(context),
               ),
               StatsCard(
-                title: 'EGRESOS',
+                title: 'EXPENSES',
                 amount: state.expenses,
                 trailing: TrailingPieChart(data: state.expenseCategoriesData),
                 onTap: () => AppNavigator.navigateToExpensesPage(context),
               ),
               StatsCard(
-                title: 'FLUJO DE EFECTIVO',
+                title: 'CASH FLOW',
                 amount: state.balance,
                 trailing: state.balance == 0
                     ? Icon(
@@ -79,7 +79,7 @@ class _StatsScreenState extends State<StatsScreen> {
                 onTap: () => AppNavigator.navigateToCashFlowPage(context),
               ),
               StatsCard(
-                title: 'PRESUPUESTOS',
+                title: 'BUDGETS',
                 amount: state.expenses,
                 trailing: TrailingProgressBars(data: state.budgetsData),
                 onTap: () => AppNavigator.navigateToBudgetsStatsPage(context),

@@ -32,11 +32,19 @@ class ProfileSreen extends StatelessWidget {
     } else {
       return Scaffold(
         backgroundColor: AppColors.white,
-        appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
           title: Text(
             AppLocalizations.of(context)!.misc_settings,
           ),
         ),
+    ),
+          ),
         body: const UserProfile(),
       );
     }

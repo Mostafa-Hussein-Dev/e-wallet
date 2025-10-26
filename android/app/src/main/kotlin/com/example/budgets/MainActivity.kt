@@ -1,4 +1,4 @@
-package com.example.budgets
+package com.example.E_Wallet
 
 import io.flutter.embedding.android.FlutterActivity
 

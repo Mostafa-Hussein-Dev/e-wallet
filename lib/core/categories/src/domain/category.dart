@@ -58,7 +58,7 @@ class Category extends CategoryModel {
 
   factory Category.housing() => Category(
         id: CategoryId('housing'),
-        name: 'Vivienda',
+        name: 'Housing',
         icon: 0xe318,
         color: CategoryColors.amber,
         type: CategoryType.expense,
@@ -66,7 +66,7 @@ class Category extends CategoryModel {
 
   factory Category.food() => Category(
         id: CategoryId('food'),
-        name: 'Alimentación',
+        name: 'Food',
         icon: 0xe532,
         color: CategoryColors.red,
         type: CategoryType.expense,
@@ -74,7 +74,7 @@ class Category extends CategoryModel {
 
   factory Category.transportation() => Category(
         id: CategoryId('transportation'),
-        name: 'Transporte',
+        name: 'Transportation',
         icon: 0xf6b2,
         color: CategoryColors.blue_grey,
         type: CategoryType.expense,
@@ -82,7 +82,7 @@ class Category extends CategoryModel {
 
   factory Category.healthCare() => Category(
         id: CategoryId('healthCare'),
-        name: 'Salud',
+        name: 'Health Care',
         icon: 0xf86f,
         color: CategoryColors.cyan,
         type: CategoryType.expense,
@@ -90,7 +90,7 @@ class Category extends CategoryModel {
 
   factory Category.services() => Category(
         id: CategoryId('services'),
-        name: 'Servicios',
+        name: 'Services',
         icon: 0xe6e7,
         color: CategoryColors.indigo,
         type: CategoryType.expense,
@@ -98,7 +98,7 @@ class Category extends CategoryModel {
 
   factory Category.recreation() => Category(
         id: CategoryId('recreation'),
-        name: 'Diversión',
+        name: 'Recreation',
         icon: 0xf736,
         color: CategoryColors.purple,
         type: CategoryType.expense,
@@ -106,7 +106,7 @@ class Category extends CategoryModel {
 
   factory Category.shopping() => Category(
         id: CategoryId('shopping'),
-        name: 'Compras',
+        name: 'Shopping',
         icon: 0xf016f,
         color: CategoryColors.blue,
         type: CategoryType.expense,
@@ -114,7 +114,7 @@ class Category extends CategoryModel {
 
   factory Category.financial() => Category(
         id: CategoryId('financial'),
-        name: 'Gastos financieros',
+        name: 'Financials',
         icon: 0xf58f,
         color: CategoryColors.green,
         type: CategoryType.expense,
@@ -122,7 +122,7 @@ class Category extends CategoryModel {
 
   factory Category.education() => Category(
         id: CategoryId('education'),
-        name: 'Educación',
+        name: 'Education',
         icon: 63568,
         color: CategoryColors.deep_purple,
         type: CategoryType.expense,
@@ -130,7 +130,7 @@ class Category extends CategoryModel {
 
   factory Category.contribution() => Category(
         id: CategoryId('contribution'),
-        name: 'Contribución',
+        name: 'Contribution',
         icon: 983707,
         color: CategoryColors.pink,
         type: CategoryType.expense,
@@ -138,7 +138,7 @@ class Category extends CategoryModel {
 
   factory Category.dependents() => Category(
         id: CategoryId('dependents'),
-        name: 'Dependientes',
+        name: 'Dependents',
         icon: 63036,
         color: CategoryColors.orange,
         type: CategoryType.expense,
@@ -146,7 +146,7 @@ class Category extends CategoryModel {
 
   factory Category.investments() => Category(
         id: CategoryId('investments'),
-        name: 'Inversiones',
+        name: 'Investments',
         icon: 63513,
         color: CategoryColors.teal,
         type: CategoryType.expense,
@@ -156,23 +156,15 @@ class Category extends CategoryModel {
 
   factory Category.salary() => Category(
         id: CategoryId('salary'),
-        name: 'Salario',
+        name: 'Salary',
         icon: 0xf58f,
         color: CategoryColors.amber,
         type: CategoryType.income,
       );
 
-  factory Category.honorarium() => Category(
-        id: CategoryId('honorarium'),
-        name: 'Honorarios',
-        icon: 0xf58f,
-        color: CategoryColors.red,
-        type: CategoryType.income,
-      );
-
   factory Category.rental() => Category(
         id: CategoryId('rental'),
-        name: 'Renta de capital',
+        name: 'Rental',
         icon: 0xf58f,
         color: CategoryColors.blue_grey,
         type: CategoryType.income,
@@ -180,31 +172,15 @@ class Category extends CategoryModel {
 
   factory Category.business() => Category(
         id: CategoryId('business'),
-        name: 'Negocios',
+        name: 'Bussiness',
         icon: 0xf58f,
         color: CategoryColors.cyan,
         type: CategoryType.income,
       );
 
-  factory Category.dividends() => Category(
-        id: CategoryId('dividends'),
-        name: 'Dividendos',
-        icon: 0xf58f,
-        color: CategoryColors.indigo,
-        type: CategoryType.income,
-      );
-
-  factory Category.pension() => Category(
-        id: CategoryId('pension'),
-        name: 'Pensión',
-        icon: 0xf58f,
-        color: CategoryColors.purple,
-        type: CategoryType.income,
-      );
-
   factory Category.occasional() => Category(
         id: CategoryId('occasional'),
-        name: 'Ocasional',
+        name: 'Ocassional',
         icon: 0xf58f,
         color: CategoryColors.blue,
         type: CategoryType.income,
@@ -212,7 +188,7 @@ class Category extends CategoryModel {
 
   factory Category.gift() => Category(
         id: CategoryId('gift'),
-        name: 'Regalos',
+        name: 'Gifts',
         icon: 0xf58f,
         color: CategoryColors.teal,
         type: CategoryType.income,
@@ -233,11 +209,8 @@ class Category extends CategoryModel {
       Category.dependents(),
       Category.investments(),
       Category.salary(),
-      Category.honorarium(),
       Category.rental(),
       Category.business(),
-      Category.dividends(),
-      Category.pension(),
       Category.occasional(),
       Category.gift(),
     ];

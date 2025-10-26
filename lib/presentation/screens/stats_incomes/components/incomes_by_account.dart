@@ -19,7 +19,7 @@ class _IncomesByAccountState extends State<IncomesByAccount> {
   @override
   Widget build(BuildContext context) {
     return WidgetCard(
-      title: 'Por cuenta',
+      title: 'By Account',
       content: Observer<StatsBloc, StatsState>(
         onSuccess: (context, state) {
           return PieChartWidget(
@@ -35,7 +35,7 @@ class _IncomesByAccountState extends State<IncomesByAccount> {
           return Padding(
             padding: const EdgeInsets.all(8.0),
             child: Text(
-              'No hay transacciones en $dateString',
+              'No Transactions in $dateString',
               style: TextStyle(color: AppColors.greyDisabled),
             ),
           );

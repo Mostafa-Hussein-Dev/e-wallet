@@ -56,11 +56,11 @@ class DateFilterView extends StatelessWidget {
                   child: FittedBox(
                     fit: BoxFit.fitWidth,
                     child: Container(
-                      height: 30,
+                      height: 35,
                       constraints: BoxConstraints(minWidth: 200),
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(20),
-                        color: AppColors.primaryColor.withOpacity(0.8),
+                        color: AppColors.primaryColor.withOpacity(0.9),
                       ),
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -69,7 +69,7 @@ class DateFilterView extends StatelessWidget {
                             padding: EdgeInsets.symmetric(horizontal: 8.0),
                             icon: Icon(
                               Icons.chevron_left,
-                              color: AppColors.white.withOpacity(0.5),
+                              color: AppColors.white.withOpacity(0.9),
                             ),
                             onPressed: () => context
                                 .read<DateBloc>()
@@ -89,7 +89,7 @@ class DateFilterView extends StatelessWidget {
                                 AppLocalizations.of(context)!.localeName,
                               ).format(state.date),
                               style: TextStyle(
-                                color: AppColors.white.withOpacity(0.5),
+                                color: AppColors.white.withOpacity(0.9),
                               ),
                             ),
                           ),
@@ -97,7 +97,7 @@ class DateFilterView extends StatelessWidget {
                             padding: EdgeInsets.symmetric(horizontal: 8.0),
                             icon: Icon(
                               Icons.chevron_right,
-                              color: AppColors.white.withOpacity(0.5),
+                              color: AppColors.white.withOpacity(0.9),
                             ),
                             onPressed: () => context
                                 .read<DateBloc>()

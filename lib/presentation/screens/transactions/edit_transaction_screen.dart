@@ -180,7 +180,14 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
       return GestureDetector(
         onTap: () => FocusScope.of(context).unfocus(),
         child: Scaffold(
-          appBar: AppBar(
+          appBar: PreferredSize(
+          preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child:  AppBar(
+            backgroundColor: AppColors.primaryColor,
             title: Text(
               'Transaction',
             ),
@@ -198,7 +205,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                 padding: const EdgeInsets.all(8.0),
                 child: TextButton(
                   child: Text(
-                    'Guardar',
+                    'Save',
                     style: TextStyle(
                       color: state.isSaveEnabled
                           ? Platform.isIOS
@@ -222,6 +229,8 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
               ),
             ],
           ),
+    ),
+          ),
           body: Container(
             color: AppColors.white,
             child: ListView(
@@ -233,8 +242,8 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                   padding: const EdgeInsets.symmetric(horizontal: 16.0),
                   child: CupertinoSlidingSegmentedControl(
                     children: const {
-                      0: Text('Egreso'),
-                      1: Text('Ingreso'),
+                      0: Text('Expense'),
+                      1: Text('Income'),
                     },
                     onValueChanged: (int? index) =>
                         bloc.add(TransactionTypeChanged(index: index)),
@@ -289,7 +298,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                     child: isImageAvailable ? null : accountIcon,
                   ),
                   minLeadingWidth: 2,
-                  title: Text('Cuenta'),
+                  title: Text('Account'),
                   trailing: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
@@ -326,13 +335,13 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                       ),
                     ),
                     minLeadingWidth: 2,
-                    title: Text('Tipo'),
+                    title: Text('Type'),
                     trailing: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 16.0),
                       child: CupertinoSlidingSegmentedControl(
                         children: const {
-                          0: Text('Activo'),
-                          1: Text('Pasivo'),
+                          0: Text('Active'),
+                          1: Text('Passive'),
                         },
                         onValueChanged: (int? index) =>
                             bloc.add(IncomeTypeChanged(index: index)),
@@ -367,13 +376,13 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                       color: subCategory.color,
                     ),
                   ),
-                  title: Text('Categoría'),
+                  title: Text('Category'),
                   trailing: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       state.subCategory.fold(
                         () => Text(
-                          'Requerido',
+                          'Required',
                           style: TextStyle(color: AppColors.red),
                         ),
                         (subCategory) => Text(
@@ -409,7 +418,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                             ),
                     ),
                     minLeadingWidth: 2,
-                    title: Text('Presupuesto'),
+                    title: Text('Budget'),
                     trailing: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
@@ -439,18 +448,18 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                       ),
                     ),
                     minLeadingWidth: 2,
-                    title: Text('Administrar'),
+                    title: Text('Administrator'),
                     trailing: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         if (state.transaction.isIncomeManaged)
                           Text(
-                            'Hecho',
+                            'Allocated',
                             style: TextStyle(color: AppColors.green),
                           )
                         else
                           Text(
-                            'Requerido',
+                            'Required',
                             style: TextStyle(color: AppColors.red),
                           ),
                         SizedBox(width: 10),
@@ -471,7 +480,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                 ListTile(
                   leading: Icon(Icons.drive_file_rename_outline_outlined),
                   minLeadingWidth: 2,
-                  title: Text('Nota'),
+                  title: Text('Note'),
                   trailing: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
@@ -498,7 +507,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen>
                     leading: Icon(Icons.calendar_today_rounded),
                     title: Transform.translate(
                       offset: Offset(-20, 0),
-                      child: Text('Fecha'),
+                      child: Text('Date'),
                     ),
                     trailing: Row(
                       mainAxisSize: MainAxisSize.min,
@@ -544,7 +553,7 @@ Future<void> _showCancelOptions(
       actions: <CupertinoActionSheetAction>[
         CupertinoActionSheetAction(
           child: const Text(
-            'Descartar cambios',
+            'Discard Transaction',
             style: TextStyle(color: AppColors.red),
           ),
           onPressed: () {
@@ -555,7 +564,7 @@ Future<void> _showCancelOptions(
       ],
       cancelButton: CupertinoActionSheetAction(
         child: const Text(
-          'Continuar editando',
+          'Continue Transaction',
         ),
         onPressed: () => Navigator.pop(context),
       ),

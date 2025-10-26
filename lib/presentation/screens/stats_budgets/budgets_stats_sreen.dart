@@ -17,18 +17,18 @@ class BudgetsStatsScreen extends StatelessWidget {
       body: BlocBuilder<StatsBloc, StatsState>(
         builder: (context, state) {
           return CustomScrollView(
-            shrinkWrap: true,
+            shrinkWrap: false,
             slivers: [
               if (Platform.isIOS)
                 CupertinoSliverNavigationBar(
                   stretch: true,
-                  largeTitle: Text('Presupuestos'),
+                  largeTitle: Text('Budgets'),
                   previousPageTitle: AppLocalizations.of(context)!.misc_back,
                 ),
               if (Platform.isAndroid)
                 SliverAppBar(
                   title: Text(
-                    'Presupuestos',
+                    'Budgets',
                   ),
                   elevation: 0.5,
                   floating: true,

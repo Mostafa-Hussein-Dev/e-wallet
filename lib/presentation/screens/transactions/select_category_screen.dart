@@ -53,8 +53,14 @@ class _SelectCategoryScreenState extends State<SelectCategoryScreen>
         )
         .toList();
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Categoría'),
+        appBar: PreferredSize(
+        preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child:  AppBar(
+        title: Text('Category'),
         leading: IconButton(
           icon: Platform.isIOS
               ? Icon(Icons.arrow_back_ios)
@@ -72,7 +78,7 @@ class _SelectCategoryScreenState extends State<SelectCategoryScreen>
             padding: const EdgeInsets.all(8.0),
             child: TextButton(
               child: Text(
-                'Editar',
+                'Edit',
                 style: TextStyle(
                   color:
                       Platform.isIOS ? AppColors.primaryColor : AppColors.white,
@@ -92,11 +98,13 @@ class _SelectCategoryScreenState extends State<SelectCategoryScreen>
           ),
         ],
       ),
+    ),
+        ),
       body: Column(
         children: [
           SearchBox(
             text: state.query!,
-            hintText: 'Buscar categoría',
+            hintText: 'Search Category',
             onChanged: (query) =>
                 bloc.add(SearchSubCategory(query: query.trim())),
           ),
@@ -144,7 +152,7 @@ class _SubCategorySuggestions extends StatelessWidget {
                 bottom: 8,
               ),
               child: Text(
-                'SUGERENCIAS',
+                'Suggestions',
                 style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
                 textAlign: TextAlign.start,
               ),
@@ -213,7 +221,7 @@ class _CategoriesList extends StatelessWidget {
                 bottom: 8,
               ),
               child: Text(
-                'CATEGORÍAS',
+                'Categories',
                 style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
                 textAlign: TextAlign.start,
               ),
@@ -313,7 +321,7 @@ class _SubCategoriesList extends StatelessWidget {
                 bottom: 8,
               ),
               child: Text(
-                'SUBCATEGORÍAS',
+                'Sub Categories',
                 style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
                 textAlign: TextAlign.start,
               ),
@@ -325,7 +333,7 @@ class _SubCategoriesList extends StatelessWidget {
                 (category) => Padding(
                   padding: const EdgeInsets.all(kDefaultPadding),
                   child: Text(
-                    'No hay subcategorias añadidas aún para la categoria:  ${category.name}.',
+                    'There are no subcategories added yet for the category:  ${category.name}.',
                     style: TextStyle(color: AppColors.greySecondary),
                   ),
                 ),

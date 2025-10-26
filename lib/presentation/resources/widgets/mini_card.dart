@@ -8,6 +8,8 @@ class MiniCard extends StatelessWidget {
   final String title;
   final double amount;
   final double opacity;
+  final Color iconColor;
+  final Color iconBackgroundColor;
 
   const MiniCard({
     Key? key,
@@ -15,6 +17,8 @@ class MiniCard extends StatelessWidget {
     required this.title,
     required this.amount,
     required this.opacity,
+    required this.iconColor,
+    required this.iconBackgroundColor,
   }) : super(key: key);
 
   @override
@@ -28,7 +32,7 @@ class MiniCard extends StatelessWidget {
       elevation: 10 * opacity,
       child: Container(
         padding: EdgeInsets.all(12),
-        width: 170,
+        width: 178,
         height: 110,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -39,12 +43,12 @@ class MiniCard extends StatelessWidget {
               width: 30,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(8),
-                color: AppColors.primaryColor.withOpacity(opacity),
+                color: iconBackgroundColor.withOpacity(opacity),
               ),
-              child: Icon(icon, color: Colors.white.withOpacity(opacity)),
+              child: Icon(icon, color: iconColor.withOpacity(opacity)),
             ),
             SizedBox(
-              height: 8,
+              height: 12,
             ),
             Text(
               title,
@@ -54,7 +58,7 @@ class MiniCard extends StatelessWidget {
               ),
             ),
             SizedBox(
-              height: 8,
+              height: 5,
             ),
             Text(
               amount.toCurrencyFormat(),

@@ -24,14 +24,20 @@ class SelectBudgetScreen extends StatelessWidget {
 
   Widget _buildState(BuildContext context, EditTransactionScreenState state) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Presupuesto'),
+        appBar: PreferredSize(
+        preferredSize: Size.fromHeight(kToolbarHeight ),
+    child: ClipRRect(
+    borderRadius: BorderRadius.vertical(
+    bottom: Radius.circular(20), // Adjust the value as needed
+    ),
+    child: AppBar(
+        title: Text('Budget'),
         actions: [
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: TextButton(
               child: Text(
-                'Editar',
+                'Edit',
                 style: TextStyle(
                   color:
                       Platform.isIOS ? AppColors.primaryColor : AppColors.white,
@@ -42,6 +48,8 @@ class SelectBudgetScreen extends StatelessWidget {
           ),
         ],
       ),
+    ),
+        ),
       body: ListView(
         shrinkWrap: true,
         children: [
@@ -53,7 +61,7 @@ class SelectBudgetScreen extends StatelessWidget {
               bottom: 8,
             ),
             child: Text(
-              'PRESUPUESTOS',
+              'Budgets',
               style: TextStyle(fontWeight: FontWeight.w200, fontSize: 12),
               textAlign: TextAlign.start,
             ),
